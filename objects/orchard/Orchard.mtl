@@ -1,0 +1,206 @@
+# Blender 5.3.0 MTL File: 'Ultima tura la ferma.blend'
+# www.blender.org
+
+newmtl Apple_Leaves_0
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.143000 0.285000 0.056000
+map_Kd textures/6a9143.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Apple_Leaves_1
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.219000 0.394000 0.071000
+map_Kd textures/81a84b.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Apple_Leaves_2
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.313000 0.453000 0.096000
+map_Kd textures/98b357.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Apple_Leaves_3
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.102000 0.247000 0.057000
+map_Kd textures/5a8844.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Apple_Leaves_4
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.258000 0.365000 0.071000
+map_Kd textures/8ba34b.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Apple_Tree_Bark
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.288000 0.144000 0.069000
+map_Kd textures/926a4a.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Basket_Lining
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.530000 0.095000 0.053000
+map_Kd textures/c05741.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Basket_Wicker
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.660000 0.380000 0.151000
+map_Kd textures/d4a66c.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Dark_Orchard_Timber
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.250000 0.125000 0.055000
+map_Kd textures/896342.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Golden_Apples
+Ns 260.100006
+Ka 1.000000 1.000000 1.000000
+Kd 0.900000 0.370000 0.036000
+map_Kd textures/f3a435.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Orchard_Grass
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.185000 0.290000 0.085000
+map_Kd textures/779352.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Orchard_Gravel
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.480000 0.355000 0.195000
+map_Kd textures/b8a17a.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Orchard_Sign_Lettering
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.880000 0.770000 0.480000
+map_Kd textures/f1e3b8.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Orchard_Subsoil
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.190000 0.110000 0.060000
+map_Kd textures/795d45.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Orchard_Timber
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.430000 0.240000 0.103000
+map_Kd textures/af865a.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Red_Apples
+Ns 270.399994
+Ka 1.000000 1.000000 1.000000
+Kd 0.660000 0.041000 0.027000
+map_Kd textures/d4392e.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Wicker_Shade
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.430000 0.220000 0.077000
+map_Kd textures/af814e.png
+Ks 0.500000 0.500000 0.500000
+map_Ks textures/6c6c6c.png
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2

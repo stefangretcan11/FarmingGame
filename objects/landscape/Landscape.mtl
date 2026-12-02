@@ -1,0 +1,84 @@
+newmtl Field_Grass
+Kd 0.151 0.265 0.071
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Field_Grass.png
+
+newmtl Field_Light
+Kd 0.174 0.294 0.083
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Field_Light.png
+
+newmtl Field_Shade
+Kd 0.132 0.236 0.065
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Field_Shade.png
+
+newmtl Hill_Grass
+Kd 0.156 0.277 0.097
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Hill_Grass.png
+
+newmtl Hill_Light
+Kd 0.191 0.309 0.115
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Hill_Light.png
+
+newmtl Hill_Shade
+Kd 0.106 0.214 0.083
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Hill_Shade.png
+
+newmtl Mountain_Pine
+Kd 0.105 0.205 0.157
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Mountain_Pine.png
+
+newmtl Mountain_Rock
+Kd 0.185 0.25 0.264
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Mountain_Rock.png
+
+newmtl Mountain_Rock_Shade
+Kd 0.132 0.208 0.228
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Mountain_Rock_Shade.png
+
+newmtl Far_Green_Blue
+Kd 0.154 0.263 0.27
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Far_Green_Blue.png
+
+newmtl Far_Blue
+Kd 0.18 0.284 0.381
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Far_Blue.png
+
+newmtl Far_Blue_Shade
+Kd 0.137 0.226 0.326
+Ka 0.2 0.2 0.2
+Ks 0.0 0.0 0.0
+illum 1
+map_Kd textures/Far_Blue_Shade.png
+
